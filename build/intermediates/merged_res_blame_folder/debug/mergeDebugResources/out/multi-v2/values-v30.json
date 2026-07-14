@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.misproyectos.mqttserver-mergeDebugResources-45:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/Users/sbzgabb/.gradle/caches/9.0.0/transforms/39222e4c063eafaa3844d7f5dc8b6d11/transformed/material3-release/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

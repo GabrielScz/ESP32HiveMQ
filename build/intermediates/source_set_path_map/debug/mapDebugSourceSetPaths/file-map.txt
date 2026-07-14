@@ -1,0 +1,50 @@
+com.misproyectos.mqttserver-ui-tooling-data-release-0 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/00e93e7d81953da260f1aa0c6768de7e/transformed/ui-tooling-data-release/res
+com.misproyectos.mqttserver-foundation-release-1 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/04fbfff017edfeb758942f37394eb3ca/transformed/foundation-release/res
+com.misproyectos.mqttserver-material-release-2 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/0bd0ca4659061a52371be5f18aa6187e/transformed/material-release/res
+com.misproyectos.mqttserver-annotation-experimental-1.4.1-3 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/1a0115681603a5cc7a9a29afcb2f8c76/transformed/annotation-experimental-1.4.1/res
+com.misproyectos.mqttserver-animation-core-release-4 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/1a189c2cce043cb2ae8a79892dc29f47/transformed/animation-core-release/res
+com.misproyectos.mqttserver-lifecycle-runtime-compose-release-5 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/208fd6c02f94df2750372e201bdc782f/transformed/lifecycle-runtime-compose-release/res
+com.misproyectos.mqttserver-foundation-layout-release-6 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/21a83069c39ba1e289ccc8c249473480/transformed/foundation-layout-release/res
+com.misproyectos.mqttserver-ui-util-release-7 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/22834f8bf4f4d1c206f931beac68e793/transformed/ui-util-release/res
+com.misproyectos.mqttserver-activity-ktx-1.9.3-8 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/33deedad2e221985252265fecd375bc3/transformed/activity-ktx-1.9.3/res
+com.misproyectos.mqttserver-animation-release-9 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/352e9c64bcca6e7b994c2db7173ab427/transformed/animation-release/res
+com.misproyectos.mqttserver-activity-1.9.3-10 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/38652590f0ed5289860aa9ca06b196bf/transformed/activity-1.9.3/res
+com.misproyectos.mqttserver-material3-release-11 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/39222e4c063eafaa3844d7f5dc8b6d11/transformed/material3-release/res
+com.misproyectos.mqttserver-material-icons-core-release-12 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/3db6d64ae504361f608239d469aef1db/transformed/material-icons-core-release/res
+com.misproyectos.mqttserver-runtime-saveable-release-13 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/45fe140c5d03059ec739ed33ddb248e9/transformed/runtime-saveable-release/res
+com.misproyectos.mqttserver-ui-tooling-preview-release-14 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/50df275663af1fc5203390c46fecbe62/transformed/ui-tooling-preview-release/res
+com.misproyectos.mqttserver-lifecycle-viewmodel-ktx-2.8.7-15 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/62a67d9fbeea8b3607dbc0dfbfc9ad53/transformed/lifecycle-viewmodel-ktx-2.8.7/res
+com.misproyectos.mqttserver-core-ktx-1.15.0-16 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/665044faaae06ea8acfb62097ae505fd/transformed/core-ktx-1.15.0/res
+com.misproyectos.mqttserver-startup-runtime-1.1.1-17 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/6746cfeb92cea1cd712a4e90a21c8ce5/transformed/startup-runtime-1.1.1/res
+com.misproyectos.mqttserver-activity-compose-1.9.3-18 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/70d9d5c5bd246fb6cff58bd693b60dc2/transformed/activity-compose-1.9.3/res
+com.misproyectos.mqttserver-ui-unit-release-19 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/735cb97ffa96421b821a20ae879e86c3/transformed/ui-unit-release/res
+com.misproyectos.mqttserver-material-ripple-release-20 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/755bc37cf44c677f7375733a1b2858db/transformed/material-ripple-release/res
+com.misproyectos.mqttserver-ui-tooling-release-21 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/77eef8d9c15cc3f75896cb33b4d2b049/transformed/ui-tooling-release/res
+com.misproyectos.mqttserver-profileinstaller-1.3.1-22 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/7c5682b43609b2cead78e7a08ab4dba7/transformed/profileinstaller-1.3.1/res
+com.misproyectos.mqttserver-runtime-release-23 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/7da4dfabdb37e3c900f3733b7d562576/transformed/runtime-release/res
+com.misproyectos.mqttserver-customview-poolingcontainer-1.0.0-24 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/80bc48a5343754b7b77207cd50c63ac8/transformed/customview-poolingcontainer-1.0.0/res
+com.misproyectos.mqttserver-savedstate-1.2.1-25 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/83d2ce1ca8e8cd67ee2e59afccf3a19f/transformed/savedstate-1.2.1/res
+com.misproyectos.mqttserver-ui-release-26 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/85a470664bbd7ef02e455284e6dd534d/transformed/ui-release/res
+com.misproyectos.mqttserver-ui-geometry-release-27 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/86ce129b3a854707341462b997772c15/transformed/ui-geometry-release/res
+com.misproyectos.mqttserver-ui-test-manifest-1.7.5-28 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/9abe53d9cefc5a9cf156005c00133031/transformed/ui-test-manifest-1.7.5/res
+com.misproyectos.mqttserver-core-runtime-2.2.0-29 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/9b574bf5c49d6bfad120397b69ecb60b/transformed/core-runtime-2.2.0/res
+com.misproyectos.mqttserver-ui-text-release-30 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/9c3dbc535764a6602af71d3bb5a6e793/transformed/ui-text-release/res
+com.misproyectos.mqttserver-lifecycle-process-2.8.7-31 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/a1ea355e5556573dec8508f86976a473/transformed/lifecycle-process-2.8.7/res
+com.misproyectos.mqttserver-tracing-1.2.0-32 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/ac908905c354056a745b598014dfa528/transformed/tracing-1.2.0/res
+com.misproyectos.mqttserver-savedstate-ktx-1.2.1-33 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/bf167bd28b579db0e695c9304a6867bc/transformed/savedstate-ktx-1.2.1/res
+com.misproyectos.mqttserver-core-1.15.0-34 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/c01d77ad6ba5ee01fde21573ed3c6f32/transformed/core-1.15.0/res
+com.misproyectos.mqttserver-emoji2-1.3.0-35 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/d1df9645f14affa169a2e9abd25123ab/transformed/emoji2-1.3.0/res
+com.misproyectos.mqttserver-lifecycle-livedata-core-2.8.7-36 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/d90f7adf722c07635bbe67ac4520aee2/transformed/lifecycle-livedata-core-2.8.7/res
+com.misproyectos.mqttserver-ui-graphics-release-37 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/db7508961999d8cbdc4ac7b6076fdf81/transformed/ui-graphics-release/res
+com.misproyectos.mqttserver-lifecycle-viewmodel-release-38 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/eea48bf9a5222990b7dc2eea4854f5a1/transformed/lifecycle-viewmodel-release/res
+com.misproyectos.mqttserver-lifecycle-viewmodel-savedstate-2.8.7-39 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/ef4f27a7c288f255f7598ffd274460a6/transformed/lifecycle-viewmodel-savedstate-2.8.7/res
+com.misproyectos.mqttserver-lifecycle-runtime-release-40 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/f033f0b17c567bd81d6296d78dfba0fe/transformed/lifecycle-runtime-release/res
+com.misproyectos.mqttserver-graphics-path-1.0.1-41 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/f12abcf8e69f54c69aeb409843d6cd5f/transformed/graphics-path-1.0.1/res
+com.misproyectos.mqttserver-lifecycle-runtime-ktx-release-42 /Users/sbzgabb/.gradle/caches/9.0.0/transforms/fda2803800f78006fae4d5a580eca434/transformed/lifecycle-runtime-ktx-release/res
+com.misproyectos.mqttserver-pngs-43 /Users/sbzgabb/Downloads/Mqttserver/Mqttserver kt/build/generated/res/pngs/debug
+com.misproyectos.mqttserver-resValues-44 /Users/sbzgabb/Downloads/Mqttserver/Mqttserver kt/build/generated/res/resValues/debug
+com.misproyectos.mqttserver-packageDebugResources-45 /Users/sbzgabb/Downloads/Mqttserver/Mqttserver kt/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.misproyectos.mqttserver-packageDebugResources-46 /Users/sbzgabb/Downloads/Mqttserver/Mqttserver kt/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.misproyectos.mqttserver-debug-47 /Users/sbzgabb/Downloads/Mqttserver/Mqttserver kt/build/intermediates/merged_res/debug/mergeDebugResources
+com.misproyectos.mqttserver-debug-48 /Users/sbzgabb/Downloads/Mqttserver/Mqttserver kt/src/debug/res
+com.misproyectos.mqttserver-main-49 /Users/sbzgabb/Downloads/Mqttserver/Mqttserver kt/src/main/res
